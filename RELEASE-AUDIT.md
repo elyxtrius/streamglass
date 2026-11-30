@@ -13,7 +13,7 @@ remains 0.8.2. See [release details and limits](webos/RELEASE-0.8.4.md).
 ## Installer verification for 0.7.3 — 2026-11-05 UTC
 
 Validated runtime source: `39e7cdb899d3bfcd439c09319123d2bdd12e6eaf`.
-[Run 41931755034](https://github.com/skaz101/streamglass/actions/runs/41931755034)
+[Run 41931755034](https://github.com/elyxtrius/streamglass/actions/runs/41931755034)
 passed 49 unit tests, all browser suites, TV packaging, Android debug/release
 builds, JVM tests, lint and Android 35 native-player instrumentation. The Android
 job passed on attempt 2 after its first runner's slow package download was
@@ -68,7 +68,7 @@ Playwright Chromium. Physical-device frame pacing remains unverified.
 
 ## Android 0.6.3 fluid browsing and controls
 
-[Validation run 41411104884](https://github.com/skaz101/streamglass/actions/runs/41411104884) passed at `aa5f64762946f01935604c987fe097d62ce30b0d`.
+[Validation run 41411104884](https://github.com/elyxtrius/streamglass/actions/runs/41411104884) passed at `aa5f64762946f01935604c987fe097d62ce30b0d`.
 
 Android debug/release builds, both lint variants, JVM/shared tests, six browser suites and native playback on Android 35 passed. Mobile checks include refresh scroll preservation, neutral search focus, removal of live-search instructions, Type/Sort sheet selections, interrupted transitions, reduced motion, theme persistence and existing account/playback behavior. Search and My List screenshots were reviewed. Physical-phone frame pacing remains unverified.
 
@@ -82,7 +82,7 @@ The source commit adds this audit and removes temporary build-transfer/visual-re
 
 ## Android 0.6.2 appearance and profile
 
-[Validation run 41402266011](https://github.com/skaz101/streamglass/actions/runs/41402266011) passed at `15d9321862bb2f428f662004c736039b80bd0aed`.
+[Validation run 41402266011](https://github.com/elyxtrius/streamglass/actions/runs/41402266011) passed at `15d9321862bb2f428f662004c736039b80bd0aed`.
 
 Android debug/release builds, lint, JVM tests, shared tests, six browser suites and real native playback on Android 35 passed. Mobile coverage includes saved themes across reload, OLED black backgrounds, profile email, search clearing and existing navigation/playback behavior. Purple settings, search and profile screenshots were reviewed. Physical-phone testing remains pending.
 
@@ -96,7 +96,7 @@ The source commit only adds this audit and removes temporary transfer/review too
 
 ## Android 0.6.1 motion and full-video dimming
 
-[Validation run 41399125611](https://github.com/skaz101/streamglass/actions/runs/41399125611)
+[Validation run 41399125611](https://github.com/elyxtrius/streamglass/actions/runs/41399125611)
 passed at `dbfef94838a1b67f1bc9e50a76394ec84d9b2605`:
 
 - Shared Node tests, six Android JVM tests and the source-export regression.
@@ -133,7 +133,7 @@ This remains a preview with release WebView debugging disabled. LG stays on 0.4.
 
 ## Android 0.6.0 native player
 
-[Validation run 41393673766](https://github.com/skaz101/streamglass/actions/runs/41393673766)
+[Validation run 41393673766](https://github.com/elyxtrius/streamglass/actions/runs/41393673766)
 passed at `8d94fd5c560ec2eb7737ee6ca671e10c65933d7e`:
 
 - 40 shared Node tests, six Android JVM tests and the source-export regression.
@@ -168,7 +168,7 @@ preview, with WebView debugging disabled. LG remains on 0.4.0.
 
 ## Android 0.5.0
 
-[Validation run 41290194733](https://github.com/skaz101/streamglass/actions/runs/41290194733)
+[Validation run 41290194733](https://github.com/elyxtrius/streamglass/actions/runs/41290194733)
 passed at `271891b6a7ecdd4e2cbd494f1deef4f33b4f0afb`:
 
 - 40 shared Node tests, three Android JVM tests and the source-export regression.
@@ -244,7 +244,7 @@ Android signer certificate SHA-256:
 
 ## Fresh CI validation
 
-[Run 41288138848](https://github.com/skaz101/streamglass/actions/runs/41288138848)
+[Run 41288138848](https://github.com/elyxtrius/streamglass/actions/runs/41288138848)
 passed both jobs at commit `cc18d7afd3e61fa92c731430b75c673bd0e5e49e`.
 
 - Clean npm installation, 40 shared Node tests, and the source-export regression.
@@ -278,13 +278,13 @@ they do not validate this port.
 
 ## GitHub Release publication
 
-[StreamGlass 0.4.0 Preview](https://github.com/skaz101/streamglass/releases/tag/v0.4.0)
+[StreamGlass 0.4.0 Preview](https://github.com/elyxtrius/streamglass/releases/tag/v0.4.0)
 contains the unchanged original APK/IPK, the cleaned corresponding source ZIP,
 and SHA256SUMS. The release is marked as a prerelease pending physical-device
 validation. The source snapshot and tag point to
 `63709d73b88099ffc2f21ebbded199f07288ec2a`.
 
-[Publish run 41288666947](https://github.com/skaz101/streamglass/actions/runs/41288666947)
+[Publish run 41288666947](https://github.com/elyxtrius/streamglass/actions/runs/41288666947)
 verified the existing successful validation run, checked the original installer
 checksums, tested source-export exclusions, and compared all uploaded asset
 sizes and SHA-256 digests before publishing the draft. The temporary publication
@@ -295,7 +295,7 @@ retains the original source snapshot; no history was rewritten.
 
 This is a development-branch update, not a new published installer.
 Validated source: `b3f971fe668d56420de3205f8bb76771445acb8c`.
-[Validation run 41585509584](https://github.com/skaz101/streamglass/actions/runs/41585509584)
+[Validation run 41585509584](https://github.com/elyxtrius/streamglass/actions/runs/41585509584)
 passed both webOS/browser and Android jobs.
 
 - React route rendering, featured slideshow controls, reduced motion, calendar
@@ -336,7 +336,7 @@ published by this source update.
 ## Published installer build 0.7.0 — 2026-11-03 UTC
 
 Validated runtime source: `7bd99323e9d6109d69328318ba03b27d96524da3`.
-[Run 41590901554](https://github.com/skaz101/streamglass/actions/runs/41590901554)
+[Run 41590901554](https://github.com/elyxtrius/streamglass/actions/runs/41590901554)
 passed webOS packaging, all browser integration suites, 43 unit tests, Android
 release/debug builds, lint and Android 35 native-player instrumentation.
 
@@ -357,7 +357,7 @@ release/debug builds, lint and Android 35 native-player instrumentation.
 ## Published installer build 0.7.1 — 2026-11-03 UTC
 
 Validated runtime source: `a9cf1d3d5690ce162fdf8a3b4a983f253bfb0f36`.
-[Run 41594189047](https://github.com/skaz101/streamglass/actions/runs/41594189047)
+[Run 41594189047](https://github.com/elyxtrius/streamglass/actions/runs/41594189047)
 passed TV packaging, all browser suites, 49 unit tests, Android debug/release
 builds, lint and Android 35 native-player instrumentation. The landscape check
 waits for the loaded carousel before measuring its controls.
@@ -380,7 +380,7 @@ waits for the loaded carousel before measuring its controls.
 ## Published installer build 0.7.2 — 2026-11-03 UTC
 
 Validated runtime source: `3840ce9dc5aad40ceb1a054d749bbcb8efae22bc`.
-[Run 41597702698](https://github.com/skaz101/streamglass/actions/runs/41597702698)
+[Run 41597702698](https://github.com/elyxtrius/streamglass/actions/runs/41597702698)
 passed 49 unit tests, TV packaging, browser suites, Android debug/release
 builds and lint, and Android 35 native-player instrumentation.
 

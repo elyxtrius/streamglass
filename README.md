@@ -8,10 +8,10 @@ See [TV release notes](webos/RELEASE-0.8.4.md) and [Android release notes](andro
 
 ## Downloads
 
-- [**Android 0.8.2 APK**](https://github.com/skaz101/streamglass/releases/download/v0.8.2/streamglass-android-0.8.2.apk) — updates the original preview installation.
-- [Android 0.8.2 release, source and checksums](https://github.com/skaz101/streamglass/releases/tag/v0.8.2)
-- [LG TV 0.8.4 installer (.ipk)](https://github.com/skaz101/streamglass/releases/download/v0.8.4/com.streamglass.tv_0.8.4_all.ipk)
-- [LG 0.8.4 release, source and checksums](https://github.com/skaz101/streamglass/releases/tag/v0.8.4)
+- [**Android 0.8.2 APK**](https://github.com/elyxtrius/streamglass/releases/download/v0.8.2/streamglass-android-0.8.2.apk) — updates the original preview installation.
+- [Android 0.8.2 release, source and checksums](https://github.com/elyxtrius/streamglass/releases/tag/v0.8.2)
+- [LG TV 0.8.4 installer (.ipk)](https://github.com/elyxtrius/streamglass/releases/download/v0.8.4/com.streamglass.tv_0.8.4_all.ipk)
+- [LG 0.8.4 release, source and checksums](https://github.com/elyxtrius/streamglass/releases/tag/v0.8.4)
 
 The Android update retains the original application ID and preview certificate.
 Install it over the existing app to preserve local account data.
@@ -26,7 +26,7 @@ Configure addons in your Stremio account, then sign in to StreamGlass. Playback 
 
 ## Build
 
-[CI: TV/browser and Android validation](https://github.com/skaz101/streamglass/actions/workflows/validate.yml).
+[CI: TV/browser and Android validation](https://github.com/elyxtrius/streamglass/actions/workflows/validate.yml).
 
 Use Node.js 22 or 24.
 

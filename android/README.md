@@ -14,7 +14,7 @@ first hardware test device. This version is designed for touch, not Android TV.
 
 ## Install
 
-Download [streamglass-android-0.8.2.apk](https://github.com/skaz101/streamglass/releases/download/v0.8.2/streamglass-android-0.8.2.apk) on your phone and open it. Allow installation
+Download [streamglass-android-0.8.2.apk](https://github.com/elyxtrius/streamglass/releases/download/v0.8.2/streamglass-android-0.8.2.apk) on your phone and open it. Allow installation
 from that browser or file manager when Android asks. Open StreamGlass and sign
 in with the same Stremio account used on your TV. This is a separate installation;
 it does not replace Stremio or the LG app. Account library/addons/progress sync
